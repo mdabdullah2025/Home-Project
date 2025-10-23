@@ -1,0 +1,283 @@
+body.div_body
+{
+    background-color: #e1e1e1;
+}
+
+
+div.div_main_border
+{
+    width: 991px;
+    height: 11in;
+    border: 1px solid black;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+
+
+div.div_main_head
+{
+    width: 895px;
+    height: 110px;
+    background-color: #bddfc7;
+    margin-left: auto;
+    margin-right: auto;
+    /* overflow: hidden; */
+}
+div img.div_img
+{
+    width: 100px;
+    /* height: 100px; */
+    
+    padding-left: 15px;
+    padding-top: 5px;
+    /* padding-bottom: 0px; */
+}
+div.div_head_text
+{
+    text-align: center;
+    padding-top: 0px;
+    color: #008001;
+    font-size: 15px;
+    line-height: 2px;
+    margin-top: 0px;
+}
+p.bangladesh
+{
+    padding-top: 0;
+    font-size: 28px;
+    margin-top: -75px;
+}
+p.ministry
+{
+    font-size: 25px;
+    word-spacing: 3px;
+}
+a.head_link
+{
+    text-decoration: none;
+    color: #008001;
+    font-size: 18px;
+}
+div.div_manu_bar
+{
+    width: 895px;
+    height: 29px;
+    background-color: #5ca172;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 0;
+}
+ul.manu_bar_ul
+{
+    display: block;
+    text-align: center;
+    /* margin-top: 15px; */
+    padding-top: 0px;
+    padding-bottom: 0;
+    
+    
+
+    /* text-decoration: none; */
+    /* color: white; */
+
+}
+li.manu_li
+{
+    color: white;
+    border: 1px solid #f1db2d;
+    display: inline;
+    word-spacing: 9px;
+    padding: auto;
+    padding-right: 5px;
+    padding-left: 5px;
+    /* width: 30px; */
+    
+}
+a.manu_bar_a
+{
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+    word-spacing: 5px;
+}
+div.div_info
+{
+    width: 895px;
+    height: 490px;
+    border: 1px solid black;
+    /* margin-top: 50px; */
+    margin-left: auto;
+    margin-right: auto;
+    background-color: #f8f8f8;
+    
+    
+
+}
+/* marquee
+{
+    marquee:;
+} */
+div.div_online_application
+{
+    width: 700px;
+    height: 280px;
+    border: 1px solid black;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 30px;
+    background-color: white;
+    border-radius: 10px;
+}
+/* div.div_online_application
+{
+    width: 500px;
+    height: 150px;
+    border: 1px solid black;
+    border-radius: 20px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 50px;
+    background-color: #f8f8f8;
+} */
+fieldset.online_application1
+{
+    width: 550px;
+    height: 180px;
+    border: 1px solid black;
+    border-radius: 20px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 30px;
+    background-color: #f8f8f8;
+}
+legend.online_application2
+{
+    border-radius: 20px;
+    background-color: #5ca172;
+    width: 520px;
+    height: 30px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 30px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    color: white;
+    font-size: 25px;
+}
+form
+{
+
+}
+p.from_user
+{
+    width: 560px;
+    height: 43px;
+    background-color: #f0f0f0;
+    padding-top: 15px;
+    padding-left: 10px;
+}
+input.input_userid
+{
+    width: 219px;
+    height: 25px;
+
+}
+input.input_password
+{
+    width: 219px;
+    height: 25px;
+    
+
+}
+
+p.from_password
+{
+    width: 560px;
+    height: 43px;
+    background-color: #f0f0f0;
+    padding-top: 15px;
+    padding-left: 10px;
+}
+
+
+
+div.div_footer
+{
+    width: 895px;
+    height: 150px;
+    background-color: #5ca172;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 0;
+    padding-top: 3px;
+}
+div.div_img_footer
+{
+
+    position: relative;
+    margin-left: 690px;
+}
+img.img_footer
+{
+    width: 200px;
+    /* height: 145px; */
+    margin-right: 20px;
+    margin-bottom: 20px;
+    position: absolute;
+}
+p.pra_footer1
+{
+    color: white;
+    font-size: 20px;
+    /* margin-right: 0;
+    padding-top: 15px;
+    padding-left: 30px; */
+    margin-top: 5px;
+    padding-top: 40px;
+    padding-left: 10px;
+    
+}
+p.pra_footer2
+{
+    color: white;
+    font-size: 20px;
+    /* margin-right: 0;
+    padding-top: 15px;
+    padding-left: 30px; */
+    margin-left: 525px;
+    padding-top: -30px;
+}
+p.info_blank
+{
+    color: red;
+    text-align: center;
+    font-size: 25px;
+
+}
+div.div_up_footer
+{
+    width: 895px;
+    height: 100px;
+    background-color: #bed0c4;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 0;
+    padding-top: 3px;
+}
+p.pra_up_footer1
+{
+    font-size: 20px;
+    text-align: center;
+}
+p.pra_up_footer2
+{
+    font-size: 20px;
+    text-align: center;
+}
+a.up_footer_link
+{
+    text-decoration: none;
+    /* color: #008001; */
+    font-size: 18px;
+}
